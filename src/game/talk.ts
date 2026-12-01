@@ -371,6 +371,8 @@ export const TALK_LINES: Record<Reply, Lines> = {
 /** 依個性的台詞（跟大家的台詞一起抽，出現機率比較高） */
 const BY_PERSONALITY: Record<Personality, Partial<Record<Reply, Lines>>> = {
   guardian: {
+    brush: L(["牙齒要好好刷，我在旁邊陪你"], ["はをしっかりみがこうね、そばにいるよ"], ["Brush well. I'll stay right beside you"]),
+    school: L(["上課要專心，我在家幫你加油"], ["じゅぎょうをよくきいてね、おうちでおうえんしてるよ"], ["Listen well in class. I'm cheering at home"]),
     hot: L(["天氣熱，我幫你記得多喝水"], ["あついから、おみずをのむの、おぼえておくね"], ["It's hot. I'll remind you to drink water"]),
     bye: L(["掰掰，我會在這裡等你平安回來"], ["バイバイ、ぶじにかえるのをまってるね"], ["Bye. I'll wait for you to come back safe"]),
     bath: L(['地板滑滑的，洗澡要慢慢走喔'], ['ゆかがすべるから、ゆっくりあるいてね'], ['The floor is slippery. Walk slowly']),
@@ -395,6 +397,8 @@ const BY_PERSONALITY: Record<Personality, Partial<Record<Reply, Lines>>> = {
     play: L(["好呀，我陪你玩，要小心不要跌倒喔"], ["いいよ、いっしょにあそぼう。ころばないでね"], ["Sure! Let's play, but don't trip"]),
   },
   brave: {
+    come: L(["衝過去囉！咻的一下就到！"], ["いくぞ！びゅんってすぐつくよ！"], ["Here I come! Zoom, I'm there!"]),
+    night: L(["晚安！黑黑的我不怕，放心睡"], ["おやすみ！くらくてもへいき、あんしんしてね"], ["Good night! I'm not scared of the dark"]),
     bath: L(["水花我不怕！我先跳進去！"], ["みずしぶきなんてへっちゃら！さきにとびこむよ！"], ["Splashes don't scare me! I'll jump in first!"]),
     goOut: L(["出發！外面有好多新東西等你發現"], ["しゅっぱつ！そとにはあたらしいはっけんがいっぱい！"], ["Off you go! So many new things to find!"]),
     howAreYou: L(['精神滿滿！今天可以飛一百圈！'], ['げんきいっぱい！ひゃくしゅうとべるよ！'], ['Full of power! I can fly a hundred laps!']),
@@ -419,6 +423,8 @@ const BY_PERSONALITY: Record<Personality, Partial<Record<Reply, Lines>>> = {
     hungry: L(["吃飽飽，才有力氣去冒險！"], ["いっぱいたべて、ぼうけんのちからをつけよう！"], ["Eat up! We need power for adventures!"]),
   },
   cautious: {
+    bath: L(["水、水會不會太燙…慢慢進去喔"], ["お、おゆ、あつくない…？ゆっくりはいってね"], ["I-is the water too hot…? Go in slowly"]),
+    sing: L(["我、我小小聲唱可以嗎…啦啦…"], ["ち、ちいさなこえでうたってもいい…？らら…"], ["C-can I sing quietly…? La la…"]),
     bye: L(["掰、掰掰…要記得回來找我喔"], ["バ、バイバイ…またきてね、わすれないでね"], ["B-bye… please remember to come back"]),
     fly: L(["我、我飛低一點就好…"], ["ひ、ひくくとぶね…"], ["I-I'll fly a little low…"]),
     sorry: L(["沒、沒關係…我已經不難過了"], ["だ、だいじょうぶ…もうかなしくないよ"], ["I-it's okay… I'm not sad anymore"]),
@@ -446,6 +452,8 @@ const BY_PERSONALITY: Record<Personality, Partial<Record<Reply, Lines>>> = {
     hot: L(["好、好熱…我可以躲在你影子裡嗎？"], ["あ、あつい…あなたのかげにはいっていい？"], ["I-it's hot… can I hide in your shade?"]),
   },
   playful: {
+    home: L(["你回來了！快快快，換我們玩了！"], ["おかえり！はやくはやく、あそぶばんだよ！"], ["You're back! Quick, quick, play time!"]),
+    school: L(["下課的時候，你都玩什麼遊戲呀？"], ["やすみじかんは、なにしてあそぶの？"], ["What games do you play at recess?"]),
     hot: L(["好熱！我們來玩潑水遊戲！"], ["あつい！みずかけっこしよう！"], ["So hot! Let's play a splashy water game!"]),
     fly: L(["我們來比賽誰先飛到那邊！"], ["あそこまで、どっちがはやいかきょうそう！"], ["Race you over there!"]),
     birthday: L(["生日快樂！我們來玩一整天！"], ["おめでとう！きょうはいちにちあそぼう！"], ["Happy birthday! Let's play all day long!"]),
