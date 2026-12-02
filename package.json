@@ -1,7 +1,7 @@
 {
   "name": "fairypocket",
   "private": true,
-  "version": "0.59.13",
+  "version": "0.59.14",
   "type": "module",
   "scripts": {
     "dev": "vite",
